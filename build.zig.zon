@@ -1,0 +1,20 @@
+.{
+    .name = .jarvinn,
+    .version = "0.2.0",
+    .fingerprint = 0xaa36a61c2df77aca,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        .libjarv = .{
+            .url = "git+https://github.com/axelerontech/libjarv.git#e4cac425b7aecc18e61c3dd4e464520a2c17491c",
+            .hash = "libjarv-0.1.0-dIygnX9SAwDBaZFkxXw7P9TIyKIITb1j9Y06RTFnuLt4",
+        },
+    },
+    .paths = .{
+        "LICENSE",
+        "README.md",
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "third_party",
+    },
+}

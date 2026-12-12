@@ -1,0 +1,15 @@
+.zig-cache/
+zig-out/
+zig-pkg/
+/jarvinn
+/.codeidx/
+.jarvinnrc
+.env
+.env.*
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.DS_Store
+/.cache/
+/.claude/
